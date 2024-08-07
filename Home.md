@@ -7,7 +7,7 @@ O sistema adapta as coleções do Tainacan para serem usadas em cenário de inst
 A wiki está organizada com base na natureza de cada funcionalidade:
 - [Introdução Técnica](Introdução-Técnica);
 - Visão Pública
-  - Modificações gerais do tema;
+  - [Modificações gerais do tema](Modificações-gerais-do-tema);
   - Página Pública da Instituição;
   - Página Pública das Atividades de Eventos;
   - Modos de Visualização das Listas de Instituições e Eventos;
