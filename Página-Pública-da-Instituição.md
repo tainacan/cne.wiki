@@ -6,7 +6,7 @@
 ## Funções relevantes
 
 ### `cne_instituicao_single_page_content()`
--Usando o filtro `the_content` do WordPress, carrega-se aqui o template [/tainacan/instituicao-single-page.php](https://github.com/tainacan/cne/blob/main/tainacan/instituicao-single-page.php) ao invés do template padrão de itens do Tainacan.
+- Usando o filtro `the_content` do WordPress, carrega-se aqui o template [/tainacan/instituicao-single-page.php](https://github.com/tainacan/cne/blob/main/tainacan/instituicao-single-page.php) ao invés do template padrão de itens do Tainacan.
 - O template em si ainda usa muitas das funcionalidades que o template padrão de itens do Tainacan oferecido pelo plugin de integração do Blocksy ao Tainacan oferece, de forma que configurações continuam podendo ser feitas via menu Personalizar, embora nem todas vão se refletir da mesma forma. Por isso alguns dos filtros a seguir são filtros do próprio Blocksy;
 
 ### `cne_instituicao_single_page_hero_title_before`
