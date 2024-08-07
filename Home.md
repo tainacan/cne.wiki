@@ -19,5 +19,4 @@ A wiki está organizada com base na natureza de cada funcionalidade:
   - Comprovante de Inscrição;
   - Importador de Instituições do MuseusBR;
   - Utilitários do Editor de Blocos;
-- Outros ajustes avulsos do tema;
 - TUTORIAL: Como criar e configurar um novo "Evento atual"
