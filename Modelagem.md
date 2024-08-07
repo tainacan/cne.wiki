@@ -12,3 +12,4 @@ Em resumo:
   - A depender do fluxo por onde o usuário cria uma atividade, seus metadados serão auto-preenchidos a partir da instituição que seria sua responsável. Isso está programado nas páginas especiais do admin usando filtros do Tainacan;
 
 A imagem a seguir tenta abstrair um pouco desta modelagem:
+![image](https://github.com/user-attachments/assets/929bd280-ce89-4359-8fda-4215df216a67)
