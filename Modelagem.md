@@ -2,7 +2,7 @@ No cenário da Visite Museus, foi necessária uma adaptação de funcionalidades
 
 Em resumo:
 - **Todas as coleções são representam edições de eventos, exceto a coleção Instituições**;
--** Os itens das coleções de eventos (também referidos como atividades) terão sempre os mesmos metadados, que são definidos à nível repositório**;
+- **Os itens das coleções de eventos (também referidos como atividades) terão sempre os mesmos metadados, que são definidos à nível repositório**;
 - A coleção de Instituições possui várias particularidades:
   - Os metadados nível repositório ficam quase todos desabilitados, exceto pelos de Contato;
   - Os filtros nível repositório ficam todos desabilidados;
