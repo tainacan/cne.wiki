@@ -17,3 +17,5 @@ No código, as funções e classes são quase sempre pré-fixadas pela sigla `cn
 - `cne_get_atividades()` - Obtém uma lista de atividades, podendo ser filtrada pela instituição relacionada, por autores, etc;
 
 Estes campos parametrizados podem ser alterados diretamente no código mas também são configuráveis via Menu Personalizar, graças ao código presente em [`/inc/customizer.php`](https://github.com/tainacan/cne/blob/main/inc/customizer.php). Segue uma captura de tela destas opções:
+
+![image](https://github.com/user-attachments/assets/1ef01d0c-e579-42c9-88b2-7a15b41ef1be)
