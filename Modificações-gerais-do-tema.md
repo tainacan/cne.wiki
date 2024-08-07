@@ -1,5 +1,5 @@
 ## Arquivos envolvidos
-- [/inc/theme-tweaks](https://github.com/tainacan/cne/blob/main/inc/theme-tweaks.php);
+- [/inc/theme-tweaks.php](https://github.com/tainacan/cne/blob/main/inc/theme-tweaks.php);
 - [/style.css](https://github.com/tainacan/cne/blob/main/style.css);
 - [/assets/css/icons-tweaks](https://github.com/tainacan/cne/blob/main/assets/css/icons-tweaks.css);
 - [/assets/css/view-mode-cnegrid.css](https://github.com/tainacan/cne/blob/main/assets/css/view-mode-cnegrid.css);
@@ -10,7 +10,7 @@
 ## Funções relevantes
 
 ### `cne_enqueue_styles()`
-- É a função do tema responsável por carregar todos os estilos necessários na parte pública.
+- É a função do tema responsável por carregar todos os estilos necessários na parte pública. O `style.css` contém diversas estilizações que impactam na aparência de blocos e elementos presentes na parte pública.
 - Vale destacar aqui o carregamento condicional para alguns estilos e scripts, como acontece com o css das páginas single de Instituição e Atividades.
 - A página de Cadastro (cujo slug deve ser `cadastro`) também possui um pequeno script JS responsável por reposicionar o rótulo de uma área de texto que deve aparecer no meio do formulário de registro configurado pelo plugin User Registration. Esta área está na página em si, e foi criada com os blocos Gutenberg usando o ID `secao-interna-formulario`.:
 ![image](https://github.com/user-attachments/assets/79211442-12f3-4185-aa87-cd49805f00e3)
