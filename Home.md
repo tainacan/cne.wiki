@@ -1,3 +1,5 @@
+![Logo do Visite Museus](https://github.com/tainacan/cne/raw/main/assets/images/logo-horizontal.svg)
+
 Este projeto visa documentar os detalhes técnicos por trás das soluções implementadas para o projeto VisiteMuseus.
 
 A wiki está organizada com base na natureza de cada funcionalidade:
