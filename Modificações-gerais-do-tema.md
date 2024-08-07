@@ -23,6 +23,6 @@ Estas funções contém a lógica para o registro do modo de visualização cust
 ![image](https://github.com/user-attachments/assets/46cc765a-f224-4860-bb57-3f69ac8dedbd)
 
 ### Outras funções
-- `cne_add_collection_id_filtering_to_body_class()`: Adiciona classes ao body para identificar se o usuário está filtrando por uma coleção. Necessário pois em listas de itens de termos de taxonomia que pertencem à instituição nós precisamos esconder os filtros níve repositório como as datas que só tem relação com as atividades;
+- `cne_add_collection_id_filtering_to_body_class()`: Adiciona classes ao body para identificar se o usuário está filtrando por uma coleção. Necessário pois em listas de itens de termos de taxonomia que pertencem à instituição nós precisamos esconder os filtros nível repositório como as datas que só tem relação com as atividades;
 - `cne_change_account_icon()`: Define um ícone SVG de Museu como o acesso à conta no cabeçalho do tema;
 - `cne_remove_google_fonts_from_sources()` e `cne_disable_google_fonts()`: Removem as funcionalidades de busca no Google Fontes.  
