@@ -5,7 +5,7 @@ Este projeto visa documentar os detalhes técnicos por trás das soluções impl
 O sistema adapta as coleções do Tainacan para serem usadas em cenário de instituições e eventos recorrentes. Há também restrições e adaptações da interface e do fluxo de navegação para os usuários Gestores de Eventos. Por fim, uma funcionalidade especial permite a importação de dados de instituições a partir do Cadastro Nacional de Museus ([MuseusBR](https://cadastro.museus.gov.br)).
 
 A wiki está organizada com base na natureza de cada funcionalidade:
-- Introdução técnica;
+- [Introdução Técnica](Introdução-Técnica);
 - Visão Pública
   - Modificações gerais do tema;
   - Página Pública da Instituição;
