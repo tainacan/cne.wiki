@@ -13,7 +13,7 @@
 - Adiciona a miniatura do item na página da instituição e abre uma div para colocar título, miniatura e botões juntos;
 
 ### `cne_instituicao_single_page_hero_title_after`
-- Adiciona descrição, sigla e galeria de mídias após o título da instituição, além de fechar a div aberta no `before`. Para os metadados, é usada a função `tainacan_the_metadata()` filtrada por alguns IDs. Note o uso da classe `.screen-reader-text` para esconder os rótulos;
+- Adiciona descrição, sigla e galeria de mídias após o título da instituição, além de fechar a div aberta no `before`. Para os metadados, é usada a função `tainacan_the_metadata()` filtrada por alguns IDs. Note o uso da classe `.screen-reader-text` para esconder os rótulos. A galeria de mídias é chamada pela função `tainacan_the_item_gallery()`;
 - Adiciona a lista de Atividades da Instituição atual. Isso se dá pelo uso da chamada de `tainacan_blocksy_get_template_part( 'template-parts/tainacan-item-single-items-related-to-this' )`, que é o template do plugin de integração do Blocksy com o Tainacan que monta a área de itens relacionados. Tradicionalmente esta lista fica abaixo dos metadados do item mas aqui queremos exibir antes dos outros dados.
 - Caso o usuário esteja logado e possa editar o item atual, é inserido um botão de edição que leva para a área administrativa;
 
