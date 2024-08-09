@@ -11,7 +11,7 @@ A wiki está organizada com base na natureza de cada funcionalidade:
   - [Modificações gerais do tema](Modificações-gerais-do-tema);
   - [Página Pública da Instituição](Página-Pública-da-Instituição);
   - [Página Pública das Atividades de Eventos](Página-Pública-das-Atividades-de-Eventos);
-  - Modos de Visualização das Listas de Instituições e Eventos;
+  - [Modos de Visualização das Listas de Instituições e Eventos](Modos-de-Visualização-das-Listas-de-Instituições-e-Eventos);
 - Parte Administrativa
   - Customizações gerais no Admin do WordPress e Tainacan; 
   - Acesso e Visualização do Gestor de Eventos;
