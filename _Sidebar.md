@@ -1,4 +1,4 @@
-- [Início](tainacan/cne/wiki)
+- [Início](/cne/wiki)
 - [Modelagem](Modelagem);
 - [Introdução Técnica](Introdução-Técnica);
 - Visão Pública
