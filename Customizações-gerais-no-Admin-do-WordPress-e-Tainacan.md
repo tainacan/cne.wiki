@@ -19,6 +19,9 @@
   - [/assets/css/icons-tweaks.css](https://github.com/tainacan/cne/blob/main/assets/css/icons-tweaks.css): esta folha de estilo altera alguns ícones do Tainacan como os de status por ícones da identidade visual do VisiteMuseus;
   - [/assets/css/gestor-admin.css](https://github.com/tainacan/cne/blob/main/assets/css/gestor-admin.css): com esta folha de estilo vários elementos são simplificados, deixados maiores ou reposicionados quando o usuário é Gestor de Eventos nas páginas internas do Admin. Se tratando dos campos de entrada dos formulários, a estilização deles está fortemente dependente dos IDs dos metadados, como por exemplo, fazer o campo de estados ter mais colunas do que taxonomias geralmente tem. Isso significa que quaisquer alterações na modelagem demandam ajustes neste arquivo;
 
+### `cne_add_welcome_message()`
+Usando a _action) `admin_notices`, esta função insere a mensagem de boas vindas com a logo do VisiteMuseus no início da página que lista as instituições no Admin do WordPress;
+
 ### `cne_manage_collections_table_columns()`
 Usando _actions_ padrão do WordPress, esta função edita as colunas presentes nas tabelas padrão do WordPress que listam Instituições ou Atividades.
 - São adicionados os botões de "Cadastrar nova atividade" na lista de Instituições;
