@@ -29,8 +29,8 @@ Esta função usa o filtro `register_post_type_args` para alterar alguns comport
 - As instituições passam a ser listadas no admin do WordPress;
 - A funcionalidade de "edição em linha" é desabilitada em mais tipos de post;
 
-### `cne_collection_add_new_post()`
-Usando o filtro `admin_url`, esta função redireciona os links de criar novo post dos tipos do Tainacan para fazê-los cair no Admin do Tainacan;
+### `cne_collection_add_new_post()` e `cne_instituicoes_collection_add_new_post_menu()`
+Usando respectivamente o filtro `admin_url` e `admin_menu`, estas funções redirecionam os links de criar novo post dos tipos do Tainacan para fazê-los cair no Admin do Tainacan;
 
 ### `cne_collection_edit_post_link()`
 Utilizando o filtro `get_edit_post_link`, os links para edição dos posts presentes nas tabelas padrão do WordPress são atualizados para caírem ou na página do Tainacan ou na página do Admin da Instituição;
