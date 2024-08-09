@@ -7,7 +7,7 @@ Em resumo:
   - Os metadados nível repositório ficam quase todos desabilitados, exceto pelos de Contato;
   - Os filtros nível repositório ficam todos desabilidados;
 - Já nas coleções de eventos, temos algumas particularidades:
-  - As seções e a ordenação dos metadados sempre precisam ser criadas e configuradas, visto que não existem seções de metadado nível repositório. Um campo espcial foi criado para a seção de metadado indicar a área que representa (contato, endereço, etc);
+  - As seções e a ordenação dos metadados sempre precisam ser criadas e configuradas, visto que não existem seções de metadado nível repositório. Um campo especial foi criado para a seção de metadado indicar a área que representa (contato, endereço, etc);
   - Existem campos especiais criados para a coleção (como a página de capa e kit digital);
   - A depender do fluxo por onde o usuário cria uma atividade, seus metadados serão auto-preenchidos a partir da instituição que seria sua responsável. Isso está programado nas páginas especiais do admin usando filtros do Tainacan;
 
