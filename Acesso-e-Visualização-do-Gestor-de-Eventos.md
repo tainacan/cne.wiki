@@ -13,5 +13,13 @@ Usa da _action_ `pre_get_posts` para não mostrar instituições que não foram 
 ### `cne_instituicoes_login_redirect()` e `cne_instituicoes_modal_login_redirect()`
 Usando respectivamente os filtros `login_redirect` e `blocksy:account:modal:login:redirect_to`, redireciona o usuário após o login para a página de gestão das instituições;
 
-### `cne_custom_body_class`
+### `cne_custom_body_class()`
 Usando o filtro `admin_body_class` adiciona a importante classe `user-is-gestor` ao `<body>` do admin para que no [/assets/css/gestor-admin.css](https://github.com/tainacan/cne/blob/main/assets/css/gestor-admin.css) possa se estilizar o admin condicionado ao tipo de usuário atual;
+
+### `cne_set_tainacan_admin_options()`
+Usando filtro `tainacan-admin-ui-options` esconde diversos elementos do painel administrativo do Tainacan para o usuário Gestor. Por exemplo, remove a navegação, os cabeçalhos, tipos de metadados, etc;
+
+### Outras funções
+- `cne_hide_user_contactmethods()`: Esconde várias opções de contato na página do perfil do usuário;
+- `cne_menu_page_removing()`: Remove links desnecessários do menu admin;
+- `cne_remove_screen_options(): Remove dropdown de "opções da tela";
