@@ -22,14 +22,15 @@
 ### `cne_manage_collections_table_columns()`
 Usando _actions_ padrão do WordPress, esta função edita as colunas presentes nas tabelas padrão do WordPress que listam Instituições ou Atividades.
 - São adicionados os botões de "Cadastrar nova atividade" na lista de Instituições;
-- Os links para edição dos posts são atualizados para caírem ou na página do Tainacan ou na página do Admin da Instituição;
-- São inseridos links para se ver o item no site;
 
 ### `cne_list_collections_in_admin()`
 Esta função usa o filtro `register_post_type_args` para alterar alguns comportamentos padrão dos tipos de posts do Tainacan;
 - Rótulos são alterados para se trocar "Item" por "Instituição" ou "Atividades" em diversos locais da interface;
 - As instituições passam a ser listadas no admin do WordPress;
 - A funcionalidade de "edição em linha" é desabilitada em mais tipos de post;
+
+### `cne_collection_edit_post_link()`
+Utilizando o filtro `get_edit_post_link`, os links para edição dos posts presentes nas tabelas padrão do WordPress são atualizados para caírem ou na página do Tainacan ou na página do Admin da Instituição;
 
 ### `cne_add_collections_to_toolbar()`
 Usa a _action_ `admin_bar_menu` para adicionar links no cabeçalho do admin que facilitem a navegação entre Instituições e Atividades. Nesta função é checado se o usuário cadastrou apenas uma instituição para que neste caso seja fornecido um link imediato para a página daquela instituição no admin.
