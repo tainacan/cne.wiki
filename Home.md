@@ -15,7 +15,7 @@ A wiki está organizada com base na natureza de cada funcionalidade:
 - Parte Administrativa
   - [Customizações gerais no Admin do WordPress e Tainacan](Customizações-gerais-no-Admin-do-WordPress-e-Tainacan); 
   - [Acesso e Visualização do Gestor de Eventos](Acesso-e-Visualização-do-Gestor-de-Eventos);
-  - Página da Instituição no Admin;
+  - [Página da Instituição no Admin](Página-da-Instituição-no-Admin);
   - Auto-preenchimento das Atividades a partir da Instituição;
   - Comprovante de Inscrição;
   - Importador de Instituições do MuseusBR;
