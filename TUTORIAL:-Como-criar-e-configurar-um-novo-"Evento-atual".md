@@ -142,3 +142,16 @@ As páginas internas da Edição do Evento são as três que serão linkadas na 
 * Ao invés de publicar as páginas, deixe-as privadas. O link estará disponível para os usuários que forem Gestor de Eventos;
 * Ao definir a "ascendência" da página, ao invés de defini-las como filhas da página "Eventos", torne-as filhas diretas da página recém criada da Edição do Evento;
 * Ao inserir os padrões de bloco, os nomes mudarão para a página respectiva ("conteúdo da página de kit digital do evento", "conteúdo da página de cronograma do evento", etc);
+
+**Com todas as páginas criadas, lembre-se de atualizar as configurações do formulário de edição da coleção no Tainacan.**
+
+## Adicionando a página da edição de evento ao Menu Principal
+
+* Acesse o Painel Administrativo do WordPress: "Menu lateral" -> "Aparência" -> "Menus" e cofirme que está selecionado o Menu Principal para edição.
+* No painel lateral em "Páginas" procure o checkbox da página de edição recém criada e selecione para adicionar;
+* Reordene o item recém adicionado colocando-o abaixo da página do seu evento;
+
+## Adicionando a página da edição de evento à página Inicial
+
+* Acesso Painel Administrativo do WordPress: "Menu lateral" -> "Páginas" e procure a página "Home". Clique em editar;
+* Procure o bloco com a imagem do evento atual e troque tanto a imagem quanto seu link pela página do evento criada;
