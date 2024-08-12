@@ -13,3 +13,23 @@ Os dados aqui são puxados dinamicamente. Até a versão 6.6 do WordPress, ainda
 ![image](https://github.com/user-attachments/assets/137acd67-2963-426d-bbfd-4c7810b79e75)
 
 Para se editar ou criar algo assim, é preciso usar a opção do Editor de Código, disponível no canto superior direito do editor:
+```html
+<!-- wp:paragraph {"align":"center","metadata":{"bindings":{"content":{"source":"cne/collection-total-items","args":{"collectionId":"15"}}}},"style":{"typography":{"fontStyle":"normal","fontWeight":"700"}},"fontSize":"x-large"} -->
+<p class="has-text-align-center has-x-large-font-size" style="font-style:normal;font-weight:700"></p>
+<!-- /wp:paragraph -->
+```
+
+No código acima, o argumento "collectionId" guarda o ID 15, que trás qual a coleção que se está lendo o total de itens. A contagem só é vista na versão publicada da página.
+
+### /inc/block-filters.php
+Filtros de Blocos são usados para se alterar os valores padrão de um bloco. Aqui alteramos alguns dos valores padrão do bloco `tainacan/faceted-search` que é o responsável por exibir a lista de itens facetada do Tainacan. Como no VisiteMuseus é utilizado uma configuração de filtros horizontais, muitos ajustes no bloco precisam ser feitos até que se chegue ao *layout* encontrado nas páginas que listam os itens. Com este filtro, a maioria destes ajustes já vem definido quando o usuário insere o bloco. Outra pré-definição importante é a configuração do modo de visualização disponível como o modo "Cartão do VisiteMuseus".
+
+### /inc/block-styles.php
+Estilos de bloco são maneiras de se pré-definir algumas classes em blocos com um simples clique de botão. Isso permite que via CSS possam ser definidos ajustes que talvez ainda não existam como opção visual nos blocos. Neste arquivo serão definidos estilos de bloco sempre que forem necessários. Atualmente, um estilo relevante usado em alguns cenários é o que força um parágrafo a não ter quebra de linha, evitando em alguns cenários a quebra de layout:
+
+![image](https://github.com/user-attachments/assets/2e4fa9e0-efe0-4be4-aabb-1175900ad7b7)
+
+
+
+
+
