@@ -3,7 +3,7 @@ O conceito de "Evento atual" é bastante importante no VisiteMuseus. Embora a pl
 Foi-se criada uma modelagem para que o mínimo possível de ajustes precise ser feito sempre que uma nova edição for criada e colocada como "Evento atual". Porém, existem algumas etapas que precisam ser observadas e que não puderam ser automatizadas na modelagem atual do sistema. Descrevemos aqui um passo a passo para o lançamento de uma edição de "Evento atual"
 
 ## 1. Criação da Coleção da Edição
-O primeiro passo é criar a coleção no Tainacan. Isto pode ser feito pelo caminho "Painal Administrativo do WordPress" -> "Tainacan" -> "Criar nova coleção": 
+O primeiro passo é criar a coleção no Tainacan. Isto pode ser feito pelo caminho "Painel Administrativo do WordPress" -> "Tainacan" -> "Criar nova coleção": 
 ![Formulário de configuração da coleção](https://github.com/user-attachments/assets/c29d87ae-58fa-4b3b-a188-2be56184c374)
 
 Observações gerais sobre os campos:
