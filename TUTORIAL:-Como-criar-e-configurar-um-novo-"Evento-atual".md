@@ -11,9 +11,9 @@ Observações gerais sobre os campos:
 2. Ao preencher a descrição da coleção, lembre-se que ela aparecerá em alguns templates que puxam os dados do evento dinamicamente, como por exemplo, abaixo do banner do evento na página administrativa da instituição:
 ![Página da instituição do admin](https://github.com/user-attachments/assets/4aa82391-af0e-4c2a-94ca-7b45fd2da06c)
 3. No conjunto de opções "Opções da lista de itens", lembre-se que aqui você está impactando em como a lsita de itens da coleção se comportará por padrão. Então deve-se configurar:
-  * Em Ordenação inicial padrão, deixe "Descendente" por "data de fim";
-  * Em Modos de Visualização Disponíveis, deixe habilitado apenas o "Cartão de eventos do VisiteMuseus";
-  * Em Padrão, deixe também o "Cartão de eventos do VisiteMuseus";
+   * Em Ordenação inicial padrão, deixe "Descendente" por "data de fim";
+   * Em Modos de Visualização Disponíveis, deixe habilitado apenas o "Cartão de eventos do VisiteMuseus";
+   * Em Padrão, deixe também o "Cartão de eventos do VisiteMuseus";
 4. No conjunto de opções "Opções do formulário de edição de item", desabilitamos algumas opções e mudamos o rótulo de algumas áreas:
 ![image](https://github.com/user-attachments/assets/c40380d2-c00c-4141-875d-410359237968)
   * O tipo de documento "Texto" é desabilitado;
