@@ -16,11 +16,11 @@ Observações gerais sobre os campos:
    * Em Padrão, deixe também o "Cartão de eventos do VisiteMuseus";
 4. No conjunto de opções "Opções do formulário de edição de item", desabilitamos algumas opções e mudamos o rótulo de algumas áreas:
 ![image](https://github.com/user-attachments/assets/c40380d2-c00c-4141-875d-410359237968)
-  * O tipo de documento "Texto" é desabilitado;
-  * As opções dos "Recursos relacionados aos metadados" ficam todas desabilitadas, assim como a possibilidade de se habilitar os comentários;
-  * O rótulo do documento principal passa a ser "Imagem principal da página da atividade ou link de vídeo";
-  * O rótulo da miniatura passa a ser "Imagem menor que aparecerá na lista de atividades";
-  * O rótulo de anexos passa a ser "Outras imagens que aparecerão na página da atividade";
+   * O tipo de documento "Texto" é desabilitado;
+   * As opções dos "Recursos relacionados aos metadados" ficam todas desabilitadas, assim como a possibilidade de se habilitar os comentários;
+   * O rótulo do documento principal passa a ser "Imagem principal da página da atividade ou link de vídeo";
+   * O rótulo da miniatura passa a ser "Imagem menor que aparecerá na lista de atividades";
+   * O rótulo de anexos passa a ser "Outras imagens que aparecerão na página da atividade";
 5. O status da coleção deverá ser publicado somente quando quiserem anunciar o evento. Só é importante lembrar-se que enquanto estiver privado, somente pessoas logadas verão os dados;
 6. A miniatura e imagem de cabeçalho aqui cumprem papéis diferentes. A imagem de cabeçalho deve ser definida como o banner fino horizontal que ficará na paǵina administrativa da instituição. A miniatura deve ter o mesmo conteúdo porém em uma versão quadrada que será utilizada na versão mobile da mesma página;
 7. A Página de Capa deve ser a página criada para representar essa edição na lista de páginas do WordPress (mais adiante neste tutorial falamos dela);
