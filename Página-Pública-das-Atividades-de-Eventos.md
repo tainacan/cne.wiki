@@ -1,3 +1,5 @@
+A página pública das Atividades de Eventos no VisiteMuseus trás customizações no tradicional template de itens do Tainacan, estilizando compos como a data e o ingresso, dando maior destaque para alguns metadados e exibindo atalhos para edição caso o usuário esteja logado.
+
 ## Arquivos envolvidos
 - [/inc/atividade-single-tweaks.php](https://github.com/tainacan/cne/blob/main/inc/atividade-single-tweaks.php);
 - [/tainacan/atividade-single-page.php](https://github.com/tainacan/cne/blob/main/tainacan/atividade-single-page.php);
