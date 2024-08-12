@@ -29,4 +29,19 @@ Observações gerais sobre os campos:
 ## 2. Configure as seções de metadado
 Com a coleção configurada, mudamos para aba de metadados. Os metadados estão quase todos configurados já como espera-se, visto que usamos de metadados nível repositório herdados em todas as coleções. As seções de metadado, porém, não podem exisitir em nível repositório, por isso precisamos configurar elas do zero aqui.
 
-1. Renomeie a seção padrão "Metadados" para  
+1. Renomeie a seção padrão "Metadados" para "Informações gerais" e apague a sua descrição;
+2. Crie a seção "Endereço físico da atividade"; 
+![Seção "Endereço físico da atividade"](https://github.com/user-attachments/assets/53d3edec-6921-43c8-ba01-58b62d2bff44)
+    * Defina como descrição da seção a frase "Caso sua atividade seja presencial, preencha as informações sobre onde ocorrerá a atividade.";
+    * Configure a descrição para aparecer abaixo do nome;
+    * Habilite a opção de Seção Condicional;
+    * Defina como "Regra da seção condicional" o metadado "Formato da atividade";
+    * Defina como valor de "Formato da atividade" o valor "Presencial;
+    * Em "Opções do Visite Museus" -> "Área da Seção", defina como "Endereço físico da atividade";
+3. Crie a seção "Endereço virtual da atividade"; 
+    * Defina como descrição da seção a frase "Caso sua atividade seja virtual, ofereça informações sobre onde se dará a realização da atividade em meio digital.";
+    * Configure a descrição para aparecer abaixo do nome;
+    * Habilite a opção de Seção Condicional;
+    * Defina como "Regra da seção condicional" o metadado "Formato da atividade";
+    * Defina como valor de "Formato da atividade" o valor "Virtual;
+    * Em "Opções do Visite Museus" -> "Área da Seção", defina como "Endereço virtual da atividade";
