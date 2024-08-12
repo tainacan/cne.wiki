@@ -1,3 +1,5 @@
+O arquivo [/inc/theme-tweaks.php](https://github.com/tainacan/cne/blob/main/inc/theme-tweaks.php) contém funcionalidades tradicionalmente presentes em arquivos de tema com compatibildiade ao Tainacan, além de alguns ajustes cujo impacto e consequência estão relacionados a exibição de conteúdo na parte pública do site.
+
 ## Arquivos envolvidos
 - [/inc/theme-tweaks.php](https://github.com/tainacan/cne/blob/main/inc/theme-tweaks.php);
 - [/style.css](https://github.com/tainacan/cne/blob/main/style.css);
