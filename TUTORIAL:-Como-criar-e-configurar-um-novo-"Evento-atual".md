@@ -110,7 +110,7 @@ No menu "Aparência" -> "Personalizar" -> scrolle até a seção "Configuraçõe
 
 A opção "Coleção de Evento Atual" deve ser ajustada para a coleção desejada. Mas lembre-se: **A partir do momento em que esta configuração for salva, esta será a coleção que aparecerá como evento na página administrativa da Instituição.** Você pode, é claro, voltar para esta configuração e definir a coleção anterior se desejar.
 
-## Criando a página da edição do Evento
+## Criando a página da Edição do Evento
 
 1. Acesse a lista de páginas do WordPress e clique em "Criar nova";
 2. Defina como título da página a edição antes do nome (por exemplo, 23ª Semana Nacional dos Museus);
@@ -136,3 +136,9 @@ Com este padrão, os elementos que devem existir na página estarão prontos. Re
     * Vá em "Título da página" e defina como "Desativado" (o título da página passará a ser criado não pelo template da página, mas pelos blocos em si;
     * Vá em "Espaçamento vertical da área do conteúdo" -> "Personalizado" -> "Apenas inferior";
 
+## Criando as páginas internas da Edição do Evento
+
+As páginas internas da Edição do Evento são as três que serão linkadas na configuração da coleção. Para criar elas, pode ser seguido o mesmo fluxo descrito acima para a edição do evento, com as seguintes modificações:
+* Ao invés de publicar as páginas, deixe-as privadas. O link estará disponível para os usuários que forem Gestor de Eventos;
+* Ao definir a "ascendência" da página, ao invés de defini-las como filhas da página "Eventos", torne-as filhas diretas da página recém criada da Edição do Evento;
+* Ao inserir os padrões de bloco, os nomes mudarão para a página respectiva ("conteúdo da página de kit digital do evento", "conteúdo da página de cronograma do evento", etc);
