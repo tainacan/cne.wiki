@@ -1,0 +1,23 @@
+O conceito de "Evento atual" é bastante importante no VisiteMuseus. Embora a plataforma venha a servir de repositório para todos os eventos organizados pelo Ibram a partir da 18ª Primavera de Museus, busca-se simplificar ao máximo o acesso tanto do público externo quanto dos gestores, privilegiando-se sempre a visão de qual é o Evento que está acontecendo no momento. Este título é revezado semestralmente pelas edições da Primavera dos Museus e da Semana Nacional dos Museus. 
+
+Foi-se criada uma modelagem para que o mínimo possível de ajustes precise ser feito sempre que uma nova edição for criada e colocada como "Evento atual". Porém, existem algumas etapas que precisam ser observadas e que não puderam ser automatizadas na modelagem atual do sistema. Descrevemos aqui um passo a passo para o lançamento de uma edição de "Evento atual"
+
+## 1. Criação da Coleção da Edição
+O primeiro passo é criar a coleção no Tainacan. Isto pode ser feito pelo caminho "Painal Administrativo do WordPress" -> "Tainacan" -> "Criar nova coleção": 
+![Formulário de configuração da coleção](https://github.com/user-attachments/assets/c29d87ae-58fa-4b3b-a188-2be56184c374)
+
+Observações gerais sobre os campos:
+1. Sendo um evento recorrente, não se esqueça de colocar a edição antes do nome (por exemplo, 23ª Semana Nacional do Museus);
+2. Ao preencher a descrição da coleção, lembre-se que ela aparecerá em alguns templates que puxam os dados do evento dinamicamente, como por exemplo, abaixo do banner do evento na página administrativa da instituição:
+![Página da instituição do admin](https://github.com/user-attachments/assets/4aa82391-af0e-4c2a-94ca-7b45fd2da06c)
+3. No conjunto de opções "Opções da lista de itens", lembre-se que aqui você está impactando em como a lsita de itens da coleção se comportará por padrão. Então deve-se configurar:
+  * Em Ordenação inicial padrão, deixe "Descendente" por "data de fim";
+  * Em Modos de Visualização Disponíveis, deixe habilitado apenas o "Cartão de eventos do VisiteMuseus";
+  * Em Padrão, deixe também o "Cartão de eventos do VisiteMuseus";
+4. No conjunto de opções "Opções do formulário de edição de item", desabilitamos algumas opções e mudamos o rótulo de algumas áreas:
+![image](https://github.com/user-attachments/assets/c40380d2-c00c-4141-875d-410359237968)
+  * O tipo de documento "Texto" é desabilitado;
+  * As opções dos "Recursos relacionados aos metadados" ficam todas desabilitadas, assim como a possibilidade de se habilitar os comentários;
+  * O rótulo do documento principal passa a ser "Imagem principal da página da atividade ou link de vídeo";
+  * O rótulo da miniatura passa a ser "Imagem menor que aparecerá na lista de atividades";
+  * O rótulo de anexos passa a ser "Outras imagens que aparecerão na página da atividade";
