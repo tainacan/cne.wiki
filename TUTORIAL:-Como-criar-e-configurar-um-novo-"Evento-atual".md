@@ -21,3 +21,12 @@ Observações gerais sobre os campos:
   * O rótulo do documento principal passa a ser "Imagem principal da página da atividade ou link de vídeo";
   * O rótulo da miniatura passa a ser "Imagem menor que aparecerá na lista de atividades";
   * O rótulo de anexos passa a ser "Outras imagens que aparecerão na página da atividade";
+5. O status da coleção deverá ser publicado somente quando quiserem anunciar o evento. Só é importante lembrar-se que enquanto estiver privado, somente pessoas logadas verão os dados;
+6. A miniatura e imagem de cabeçalho aqui cumprem papéis diferentes. A imagem de cabeçalho deve ser definida como o banner fino horizontal que ficará na paǵina administrativa da instituição. A miniatura deve ter o mesmo conteúdo porém em uma versão quadrada que será utilizada na versão mobile da mesma página;
+7. A Página de Capa deve ser a página criada para representar essa edição na lista de páginas do WordPress (mais adiante neste tutorial falamos dela);
+8. A sequência de links disponível em "Opções do VisiteMuseus" também é de páginas que serão criadas mais adiante, neste caso páginas filhas da página da edição mencionada no item anterior. Estes serão os links dos botões de páginas relacionadas também disponíveis na página do admin, com exceção do botão de suporte.
+
+## 2. Configure as seções de metadado
+Com a coleção configurada, mudamos para aba de metadados. Os metadados estão quase todos configurados já como espera-se, visto que usamos de metadados nível repositório herdados em todas as coleções. As seções de metadado, porém, não podem exisitir em nível repositório, por isso precisamos configurar elas do zero aqui.
+
+1. Renomeie a seção padrão "Metadados" para  
