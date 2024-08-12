@@ -19,3 +19,18 @@ No código, as funções e classes são quase sempre pré-fixadas pela sigla `cn
 Estes campos parametrizados podem ser alterados diretamente no código mas também são configuráveis via Menu Personalizar, graças ao código presente em [`/inc/customizer.php`](https://github.com/tainacan/cne/blob/main/inc/customizer.php). Segue uma captura de tela destas opções:
 
 ![image](https://github.com/user-attachments/assets/1ef01d0c-e579-42c9-88b2-7a15b41ef1be)
+
+Conheça em mais detalhes a seguir a lógica por trás das outras funcionalidades implementadas:
+- Visão Pública
+  - [Modificações gerais do tema](Modificações-gerais-do-tema);
+  - [Página Pública da Instituição](Página-Pública-da-Instituição);
+  - [Página Pública das Atividades de Eventos](Página-Pública-das-Atividades-de-Eventos);
+  - [Modos de Visualização das Listas de Instituições e Eventos](Modos-de-Visualização-das-Listas-de-Instituições-e-Eventos);
+- Parte Administrativa
+  - [Customizações gerais no Admin do WordPress e Tainacan](Customizações-gerais-no-Admin-do-WordPress-e-Tainacan); 
+  - [Acesso e Visualização do Gestor de Eventos](Acesso-e-Visualização-do-Gestor-de-Eventos);
+  - [Página da Instituição no Admin](Página-da-Instituição-no-Admin);
+  - [Auto-preenchimento das Atividades a partir da Instituição](Auto‐preenchimento-das-Atividades-a-partir-da-Instituição);
+  - [Comprovante de Inscrição](Comprovante-de-Inscrição);
+  - [Importador de Instituições do MuseusBR](Importador-de-Instituições-do-MuseusBR);
+  - [Utilitários do Editor de Blocos](Utilitários-do-Editor-de-Blocos);
