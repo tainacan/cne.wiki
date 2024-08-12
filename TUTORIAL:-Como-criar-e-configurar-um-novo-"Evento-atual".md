@@ -100,3 +100,11 @@ Com a coleção configurada, mudamos para aba de metadados. Os metadados estão 
         * Redes sociais (desabilitar)
 
 Ao fazer este processo, recarregue a página de tempo em tempos para confirmar que a ordenação está sendo aplicada. Lembre-se de desabilitar todos os metadados da seção de metadados desativados.
+
+## Definindo a coleção como a coleção de Eventos Atual
+
+No menu "Aparência" -> "Personalizar" -> scrolle até a seção "Configurações do VisiteMuseus".
+
+![image](https://github.com/user-attachments/assets/bde58da2-7152-4a6f-aa35-e9c811f7b49f)
+
+A opção "Coleção de Evento Atual" deve ser ajustada para a coleção desejada. Mas lembre-se: **A partir do momento em que esta configuração for salva, esta será a coleção que aparecerá como evento na página administrativa da Instituição.** 
