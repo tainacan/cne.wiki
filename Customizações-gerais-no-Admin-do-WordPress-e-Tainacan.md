@@ -1,3 +1,5 @@
+Vários ajustes são feitos no Painel Administrativo do WordPress tanto para usuários administrativos quanto para gestores de eventos.
+
 ## Arquivos envolvidos
 - [/inc/admin-tweaks.php](https://github.com/tainacan/cne/blob/main/inc/admin-tweaks.php);
 - [/admin.css](https://github.com/tainacan/cne/blob/main/admin.css);
