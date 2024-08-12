@@ -135,8 +135,9 @@ Com este padrão, os elementos que devem existir na página estarão prontos. Re
 5. Por fim, há alguns ajustes de opções do tema relacionada à página. No canto superior direito do editor, há um ícone "B" com configurações do tema. Clique nele e faça dois ajustes:
 
 ![Opções do tema no editor de páginas](https://github.com/user-attachments/assets/bea1dd0d-2c54-4448-bdf6-76c80058aff1)
-    * Vá em "Título da página" e defina como "Desativado" (o título da página passará a ser criado não pelo template da página, mas pelos blocos em si;
-    * Vá em "Espaçamento vertical da área do conteúdo" -> "Personalizado" -> "Apenas inferior";
+   
+   * Vá em "Título da página" e defina como "Desativado" (o título da página passará a ser criado não pelo template da página, mas pelos blocos em si;
+   * Vá em "Espaçamento vertical da área do conteúdo" -> "Personalizado" -> "Apenas inferior";
 
 ## Criando as páginas internas da Edição do Evento
 
