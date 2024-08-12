@@ -1,3 +1,5 @@
+Os modos de visualização "Cartão do VisiteMuseus" são usados nos archives e blocos de listagens de itens do Tainacan para se dar destaque as informações relevantes no contexto do VisiteMuseus (como as datas, o estado da atividade), além de mostrar um placeholder padrão caso uma imagem não tenha sido definida para o item.
+
 ## Arquivos envolvidos
 - [/tainacan/view-mode-cnegrid.php](https://github.com/tainacan/cne/blob/main/tainacan/view-mode-cnegrid.php);
 - [/assets/css/view-mode-cnegrid.css](https://github.com/tainacan/cne/blob/main/assets/css/view-mode-cnegrid.css);
