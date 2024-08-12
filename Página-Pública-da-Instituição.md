@@ -1,3 +1,5 @@
+A página pública da Instituição no VisiteMuseus trás customizações no tradicional template de itens do Tainacan, dando maior destaque para alguns metadados e exibindo atalhos para edição caso o usuário esteja logado.
+
 ## Arquivos envolvidos
 - [/inc/instituicao-single-tweaks.php](https://github.com/tainacan/cne/blob/main/inc/instituicao-single-tweaks.php);
 - [/tainacan/instituicao-single-page.php](https://github.com/tainacan/cne/blob/main/tainacan/instituicao-single-page.php);
