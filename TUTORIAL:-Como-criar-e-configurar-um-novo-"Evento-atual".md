@@ -45,3 +45,58 @@ Com a coleção configurada, mudamos para aba de metadados. Os metadados estão 
     * Defina como "Regra da seção condicional" o metadado "Formato da atividade";
     * Defina como valor de "Formato da atividade" o valor "Virtual;
     * Em "Opções do Visite Museus" -> "Área da Seção", defina como "Endereço virtual da atividade";
+4. Crie a seção "Contato"; 
+    * Defina como descrição da seção a frase "Informações para contato com a instituição proponente da atividade. Inicialmente estes dados são carregados diretamente dos dados de sua instituição.";
+    * Configure a descrição para aparecer abaixo do nome;
+    * Em "Opções do Visite Museus" -> "Área da Seção", defina como "Contato";
+5. Crie a seção "Metadados desativados";
+    * Configure-a como uma seção privada (mas não a desative);
+6. Edite o metadado "Título";
+    * Defina como descrição do metadado o seguinte: "Título da atividade que ocorrerá no evento.";
+    * Configure a descrição para aparecer abaixo do nome;
+    * Defina como *placeholder* do metadado o seguinte: "Digite o nome da atividade ofertada pela instituição";
+    * Defina o metadado com obrigatório;
+    * Defina a quantidade máxima de caracteres como 96;
+7. Edite o metadado "Descrição";
+    * Defina como descrição do metadado o seguinte: "Descrição da atividade proposta pela instituição. Limite máximo de 632 caracteres.";
+    * Configure a descrição para aparecer abaixo do nome;
+    * Defina o metadado com obrigatório;
+    * Defina a quantidade máxima de caracteres como 632;
+8. Coloque os metadados em suas respectivas seções e na ordem correta:
+    * Informações Gerais
+        * Tipo da atividade
+        * Instituição
+        * Data de início
+        * Data de fim
+        * Horário de início
+        * Horário de fim
+        * Nome da atividade
+        * Descrição da atividade
+        * A atividade é gratuita?
+        * Ingressos
+        * Classificação indicativa
+        * Formato da atividade
+    * Endereço físico da atividade
+        * Região
+        * Estado
+        * Cidade
+        * Bairro
+        * Número (endereço)
+        * Endereço
+        * Complemento (endereço)
+        * CEP
+        * Plus Code (desabilitar)
+        * Geolocalização
+    * Endereço virtual da atividade
+        * Link de acesso
+    * Contato
+        * Telefone para visitante
+        * E-mail institucional para contato do visitante
+        * Whatsapp institucional
+        * Site
+    * Metadados desativados
+        * E-mail institucional para que o Ibram entre em contato (desabilitar)
+        * Telefone para contato institucional (desabilitar)
+        * Redes sociais (desabilitar)
+
+Ao fazer este processo, recarregue a página de tempo em tempos para confirmar que a ordenação está sendo aplicada. Lembre-se de desabilitar todos os metadados da seção de metadados desativados.
