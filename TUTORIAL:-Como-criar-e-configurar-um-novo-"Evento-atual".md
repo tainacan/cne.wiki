@@ -124,6 +124,7 @@ A opção "Coleção de Evento Atual" deve ser ajustada para a coleção desejad
 ![image](https://github.com/user-attachments/assets/44155a13-1599-4839-a8cb-acf3e23bc0cb)
 
 Com este padrão, os elementos que devem existir na página estarão prontos. Resta agora alterar o conteúdo. Nominalmente:
+
     * Trocar as cores desejadas;
     * Trocar os banners, tanto a versão desktop com mobile;
     * Trocar os link do botão "Saiba mais", que deve linkar para a página genérica do Evento (Primavera dos Museus ou Semana Nacional de Eventos);
