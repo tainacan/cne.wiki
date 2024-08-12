@@ -14,4 +14,4 @@
   - [Comprovante de Inscrição](Comprovante-de-Inscrição);
   - [Importador de Instituições do MuseusBR](Importador-de-Instituições-do-MuseusBR);
   - [Utilitários do Editor de Blocos](Utilitários-do-Editor-de-Blocos);
-- [TUTORIAL: Como criar e configurar um novo Evento atual](TUTORIAL:-Como-criar-e-configurar-um-novo-"Evento-atual");
+- [TUTORIAL: Como criar e configurar um novo Evento atual](TUTORIAL:-Como-criar-e-configurar-um-novo-%22Evento-atual%22);
