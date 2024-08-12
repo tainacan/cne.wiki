@@ -1,3 +1,5 @@
+Alguns ajustes foram feitos para se simplificar a experiência do usuário Gestor de Evento no cenário de acesso ao Painel Administrativo do WordPress. Alterações de fluxo de navegação e ocultamento de elementos, além de uma "maquiada" na interface dos formulários do Tainacan.
+
 ## Arquivos envolvidos
 - [/inc/gestor-tweaks.php](https://github.com/tainacan/cne/blob/main/inc/gestor-tweaks.php);
 - [/admin.css](https://github.com/tainacan/cne/blob/main/admin.css);
