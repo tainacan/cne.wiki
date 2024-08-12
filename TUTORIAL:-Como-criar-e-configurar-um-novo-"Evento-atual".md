@@ -7,24 +7,25 @@ O primeiro passo é criar a coleção no Tainacan. Isto pode ser feito pelo cami
 ![Formulário de configuração da coleção](https://github.com/user-attachments/assets/c29d87ae-58fa-4b3b-a188-2be56184c374)
 
 Observações gerais sobre os campos:
-1. Sendo um evento recorrente, não se esqueça de colocar a edição antes do nome (por exemplo, 23ª Semana Nacional do Museus);
+1. Sendo um evento recorrente, não se esqueça de colocar a edição antes do nome (por exemplo, 23ª Semana Nacional dos Museus);
 2. Ao preencher a descrição da coleção, lembre-se que ela aparecerá em alguns templates que puxam os dados do evento dinamicamente, como por exemplo, abaixo do banner do evento na página administrativa da instituição:
 ![Página da instituição do admin](https://github.com/user-attachments/assets/4aa82391-af0e-4c2a-94ca-7b45fd2da06c)
-3. No conjunto de opções "Opções da lista de itens", lembre-se que aqui você está impactando em como a lsita de itens da coleção se comportará por padrão. Então deve-se configurar:
+3. Confirme que o slug da coleção inclui a edição (por exemplo `23-semana-nacional-dos-museus`);
+4. No conjunto de opções "Opções da lista de itens", lembre-se que aqui você está impactando em como a lsita de itens da coleção se comportará por padrão. Então deve-se configurar:
    * Em Ordenação inicial padrão, deixe "Descendente" por "data de fim";
    * Em Modos de Visualização Disponíveis, deixe habilitado apenas o "Cartão de eventos do VisiteMuseus";
    * Em Padrão, deixe também o "Cartão de eventos do VisiteMuseus";
-4. No conjunto de opções "Opções do formulário de edição de item", desabilitamos algumas opções e mudamos o rótulo de algumas áreas:
+5. No conjunto de opções "Opções do formulário de edição de item", desabilitamos algumas opções e mudamos o rótulo de algumas áreas:
 ![image](https://github.com/user-attachments/assets/c40380d2-c00c-4141-875d-410359237968)
    * O tipo de documento "Texto" é desabilitado;
    * As opções dos "Recursos relacionados aos metadados" ficam todas desabilitadas, assim como a possibilidade de se habilitar os comentários;
    * O rótulo do documento principal passa a ser "Imagem principal da página da atividade ou link de vídeo";
    * O rótulo da miniatura passa a ser "Imagem menor que aparecerá na lista de atividades";
    * O rótulo de anexos passa a ser "Outras imagens que aparecerão na página da atividade";
-5. O status da coleção deverá ser publicado somente quando quiserem anunciar o evento. Só é importante lembrar-se que enquanto estiver privado, somente pessoas logadas verão os dados;
-6. A miniatura e imagem de cabeçalho aqui cumprem papéis diferentes. A imagem de cabeçalho deve ser definida como o banner fino horizontal que ficará na paǵina administrativa da instituição. A miniatura deve ter o mesmo conteúdo porém em uma versão quadrada que será utilizada na versão mobile da mesma página;
-7. A Página de Capa deve ser a página criada para representar essa edição na lista de páginas do WordPress (mais adiante neste tutorial falamos dela);
-8. A sequência de links disponível em "Opções do VisiteMuseus" também é de páginas que serão criadas mais adiante, neste caso páginas filhas da página da edição mencionada no item anterior. Estes serão os links dos botões de páginas relacionadas também disponíveis na página do admin, com exceção do botão de suporte.
+6. O status da coleção deverá ser publicado somente quando quiserem anunciar o evento. Só é importante lembrar-se que enquanto estiver privado, somente pessoas logadas verão os dados;
+7. A miniatura e imagem de cabeçalho aqui cumprem papéis diferentes. A imagem de cabeçalho deve ser definida como o banner fino horizontal que ficará na paǵina administrativa da instituição. A miniatura deve ter o mesmo conteúdo porém em uma versão quadrada que será utilizada na versão mobile da mesma página;
+8. A Página de Capa deve ser a página criada para representar essa edição na lista de páginas do WordPress (mais adiante neste tutorial falamos dela);
+9. A sequência de links disponível em "Opções do VisiteMuseus" também é de páginas que serão criadas mais adiante, neste caso páginas filhas da página da edição mencionada no item anterior. Estes serão os links dos botões de páginas relacionadas também disponíveis na página do admin, com exceção do botão de suporte.
 
 ## 2. Configure as seções de metadado
 Com a coleção configurada, mudamos para aba de metadados. Os metadados estão quase todos configurados já como espera-se, visto que usamos de metadados nível repositório herdados em todas as coleções. As seções de metadado, porém, não podem exisitir em nível repositório, por isso precisamos configurar elas do zero aqui.
@@ -105,6 +106,30 @@ Ao fazer este processo, recarregue a página de tempo em tempos para confirmar q
 
 No menu "Aparência" -> "Personalizar" -> scrolle até a seção "Configurações do VisiteMuseus".
 
-![image](https://github.com/user-attachments/assets/bde58da2-7152-4a6f-aa35-e9c811f7b49f)
+![Configurações no menu personalizar](https://github.com/user-attachments/assets/bde58da2-7152-4a6f-aa35-e9c811f7b49f)
 
-A opção "Coleção de Evento Atual" deve ser ajustada para a coleção desejada. Mas lembre-se: **A partir do momento em que esta configuração for salva, esta será a coleção que aparecerá como evento na página administrativa da Instituição.** 
+A opção "Coleção de Evento Atual" deve ser ajustada para a coleção desejada. Mas lembre-se: **A partir do momento em que esta configuração for salva, esta será a coleção que aparecerá como evento na página administrativa da Instituição.** Você pode, é claro, voltar para esta configuração e definir a coleção anterior se desejar.
+
+## Criando a página da edição do Evento
+
+1. Acesse a lista de páginas do WordPress e clique em "Criar nova";
+2. Defina como título da página a edição antes do nome (por exemplo, 23ª Semana Nacional dos Museus);
+3. Na barra lateral direita do Editor de Blocos há uma aba "Página", onde pode se definir:
+    * O status da publicação, que em um primeiro momento pode ser Privado, ou mesmo agendado, mas que deverá ser Público no futuro;
+    * O link, que idealmente deve incluir a edição (por exemplo `23-semana-nacional-dos-museus`);
+    * A "ascendência", que define que esta página será uma página filha de "Eventos";
+![Configurações da página da Edição](https://github.com/user-attachments/assets/8dc611dc-0ec3-4cc3-8778-1d7a8ec9685a)
+4. Para inserir de forma rápida o *layout* esperado na página, vá para o botão no canto superior esquerdo de "+" e escolha, na lista de padrões o padrão "Conteúdo da página de edição de evento":
+
+![image](https://github.com/user-attachments/assets/44155a13-1599-4839-a8cb-acf3e23bc0cb)
+ Com este padrão, os elementos que devem existir na página estarão prontos. Resta agora alterar o conteúdo. Nominalmente:
+    * Trocar as cores desejadas;
+    * Trocar os banners, tanto a versão desktop com mobile;
+    * Trocar os link do botão "Saiba mais", que deve linkar para a página genérica do Evento (Primavera dos Museus ou Semana Nacional de Eventos);
+    * Configurar o bloco de "Lista de Facetas do Tainacan" para carregar as facetas do metadado "Instituição" da coleção do evento atual;
+    * Configurar o bloco de "Busca Facetada do Tainacan" para listar a coleção do evento atual;
+5. Por fim, há alguns ajustes de opções do tema relacionada à página. No canto superior direito do editor, há um ícone "B" com configurações do tema. Clique nele e faça dois ajustes:
+![Opções do tema no editor de páginas](https://github.com/user-attachments/assets/bea1dd0d-2c54-4448-bdf6-76c80058aff1)
+    * Vá em "Título da página" e defina como "Desativado" (o título da página passará a ser criado não pelo template da página, mas pelos blocos em si;
+    * Vá em "Espaçamento vertical da área do conteúdo" -> "Personalizado" -> "Apenas inferior";
+
