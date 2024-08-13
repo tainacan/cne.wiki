@@ -102,15 +102,46 @@ Com a coleção configurada, mudamos para aba de metadados. Os metadados estão 
 
 Ao fazer este processo, recarregue a página de tempo em tempos para confirmar que a ordenação está sendo aplicada. Lembre-se de desabilitar todos os metadados da seção de metadados desativados.
 
-## Definindo a coleção como a coleção de Eventos Atual
+## 3. Personalizando os templates do tema para as páginas públicas
+
+O tema VisiteMuseus é um tema filho do Tema Blcoksy, que graças ao plugin de Integração com Tainacan possui várias funcionalidades que permitem a personalização dos templates do Tainacan visualmente. Estas adaptações, porém, são feitas por coleção, o que significa que com foi criada uma nova coleção, é preciso repetir nesta coleção os ajustes feitos em coleções de eventos existentes. 
+
+### Configurações do template da Lista de Itens
+
+No menu "Aparência" -> "Personalizar" -> scrolle até a seção "Lista de Itens de _Nome da edição e do evento_".
+
+![Configurações no menu personalizar](https://github.com/user-attachments/assets/dad3b5c0-2f0a-4a14-972e-fdc37e66c77c)
+
+Certifique-se de que:
+
+1. Em "Título de _Nome da edição e do evento_", na aba "Geral"
+    1. O layout "Banner" esteja selecionado;
+    2. Os elementos "Miniatura", "Caminho de navegação" e "Descrição" estejam desativados;
+    3. A opção "Rótulo de categoria" do elemento "Título" esteja desativada;
+    4. O alinhamento horizontal seja à esquerdda e o vertical, ao meio;
+    5. A largura do contêiner esteja "Padrão";
+    6. A imagem de fundo do container esteja "Nenhum(a)";
+    7. A altura mínima do contêiner esteja "300px";
+
+2. Em "Título de _Nome da edição e do evento_", na aba "Design"
+    1. A fonte do título seja "40px" no desktop, "36px" no tablet, com peso 600;
+    2. A cor da fonte do título seja branca (Cor 8 da paleta);
+    3. A cor de fundo do contêiner seja a cor 6 da paleta;
+
+3. Em "Controle da Busca", todas as opções devem estar desativadas, com exceção da opção "Mostrar busca simples";
+4. Em "Painel de filtros"
+
+ 
+
+## 4. Definindo a coleção como a coleção de Eventos Atual
 
 No menu "Aparência" -> "Personalizar" -> scrolle até a seção "Configurações do VisiteMuseus".
 
-![Configurações no menu personalizar](https://github.com/user-attachments/assets/bde58da2-7152-4a6f-aa35-e9c811f7b49f)
+![Configurações extras no menu personalizar](https://github.com/user-attachments/assets/bde58da2-7152-4a6f-aa35-e9c811f7b49f)
 
 A opção "Coleção de Evento Atual" deve ser ajustada para a coleção desejada. Mas lembre-se: **A partir do momento em que esta configuração for salva, esta será a coleção que aparecerá como evento na página administrativa da Instituição.** Você pode, é claro, voltar para esta configuração e definir a coleção anterior se desejar.
 
-## Criando a página da Edição do Evento
+## 5. Criando a página da Edição do Evento
 
 1. Acesse a lista de páginas do WordPress e clique em "Criar nova";
 2. Defina como título da página a edição antes do nome (por exemplo, 23ª Semana Nacional dos Museus);
@@ -139,7 +170,7 @@ Com este padrão, os elementos que devem existir na página estarão prontos. Re
    * Vá em "Título da página" e defina como "Desativado" (o título da página passará a ser criado não pelo template da página, mas pelos blocos em si;
    * Vá em "Espaçamento vertical da área do conteúdo" -> "Personalizado" -> "Apenas inferior";
 
-## Criando as páginas internas da Edição do Evento
+## 6. Criando as páginas internas da Edição do Evento
 
 As páginas internas da Edição do Evento são as três que serão linkadas na configuração da coleção. Para criar elas, pode ser seguido o mesmo fluxo descrito acima para a edição do evento, com as seguintes modificações:
 * Ao invés de publicar as páginas, deixe-as privadas. O link estará disponível para os usuários que forem Gestor de Eventos;
@@ -148,13 +179,13 @@ As páginas internas da Edição do Evento são as três que serão linkadas na 
 
 **Com todas as páginas criadas, lembre-se de atualizar as configurações do formulário de edição da coleção no Tainacan.**
 
-## Adicionando a página da edição de evento ao Menu Principal
+## 7. Adicionando a página da edição de evento ao Menu Principal
 
-* Acesse o Painel Administrativo do WordPress: "Menu lateral" -> "Aparência" -> "Menus" e cofirme que está selecionado o Menu Principal para edição.
+* Acesse o Painel Administrativo do WordPress: "Menu lateral" -> "Aparência" -> "Menus" e confirme que está selecionado o Menu Principal para edição.
 * No painel lateral em "Páginas" procure o checkbox da página de edição recém criada e selecione para adicionar;
 * Reordene o item recém adicionado colocando-o abaixo da página do seu evento;
 
-## Adicionando a página da edição de evento à página Inicial
+## 8. Adicionando a página da edição de evento à página Inicial
 
 * Acesso Painel Administrativo do WordPress: "Menu lateral" -> "Páginas" e procure a página "Home". Clique em editar;
 * Procure o bloco com a imagem do evento atual e troque tanto a imagem quanto seu link pela página do evento criada;
