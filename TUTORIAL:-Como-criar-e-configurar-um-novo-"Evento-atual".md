@@ -117,7 +117,7 @@ O tema VisiteMuseus é um tema filho do Tema Blocksy, que graças ao plugin de I
 
 ![Configurações no menu personalizar](https://github.com/user-attachments/assets/dad3b5c0-2f0a-4a14-972e-fdc37e66c77c)
 
-#### Configurações do template da Lista de Itens
+#### 2.1.1 Configurações do template da Lista de Itens
 
 No menu "Aparência" -> "Personalizar" -> scrolle até a seção "Lista de Itens de _Nome da edição e do evento_".
 
@@ -153,7 +153,7 @@ Certifique-se de que:
 5. Em "Paginação", desative a opção "Mostrar o botão 'Ir para a página'";
 6. Certifique-se de que a largura do contâiner está determinada como "Padrão".
 
-#### Configurações do template da Página do Item (página da atividade do evento)
+#### 2.1.2 Configurações do template da Página do Item (página da atividade do evento)
 
 No menu "Aparência" -> "Personalizar" -> scrolle até a seção "Item de _Nome da edição e do evento_".
 
@@ -194,7 +194,7 @@ Certifique-se de que:
     2. A cor do título deve ser a cor 3 da paleta;
     3. Em "Fonte do meta", certifique-se de que a fonte está com peso "600", altura da linha 1.3 e tamanhos: "40px" para desktop, "30px" para tablet, "20px" para mobile; 
 8. Com o tamanho das fontes customizados, retorne a aba "Geral" e desative o elemento "Título". Embora seu tamanho de fonte seja puxado destas configurações ele é carredado em outro local pelo tema;
-9. Retornando à raiz das configurações da seção "Item de _Nome da edição e do evento_", certifique se na área de "Elementos":
+9. Retornando à raiz das configurações da seção "Item de _Nome da edição e do evento_", certifique se na área de "Elementos":                                   
 ![Configurações a área de elementos da página do item no menu personalizar](https://github.com/user-attachments/assets/9696b3e8-c1be-4f29-93e1-7d32a976ec11)
     1. "Imagem destacada", "Caixa do autor" e "Posts relacionados" estejam desativados;
     2. "Caixa de compartilhamento", "Navegação de posts" e "Comentários" estejam ativados;
