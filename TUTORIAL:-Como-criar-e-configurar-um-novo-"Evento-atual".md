@@ -224,7 +224,7 @@ A opção "Coleção de Evento Atual" deve ser ajustada para a coleção desejad
 ### 3.1. Criando a página da Edição do Evento
 
 1. Acesse a lista de páginas do WordPress e clique em "Criar nova";
-2. Defina como título da página a edição antes do nome (por exemplo, 23ª Semana Nacional dos Museus);
+2. Defina como título da página, a edição antes do nome (por exemplo, 23ª Semana Nacional dos Museus);
 3. Na barra lateral direita do Editor de Blocos há uma aba "Página", onde pode se definir:
     * O status da publicação, que em um primeiro momento pode ser Privado, ou mesmo agendado, mas que deverá ser Público no futuro;
     * O link, que idealmente deve incluir a edição (por exemplo `23-semana-nacional-dos-museus`);
