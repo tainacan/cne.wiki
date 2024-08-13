@@ -129,10 +129,7 @@ Certifique-se de que:
     3. A cor de fundo do contêiner seja a cor 6 da paleta;
 
 3. Em "Controle da Busca", todas as opções devem estar desativadas, com exceção da opção "Mostrar busca simples";
-4. Em "Painel de filtros", vários ajustes são necessários para se chegar ao layout dos filtros horizontais:
- 
-![Configurações do painel de filtros menu personalizar](https://github.com/user-attachments/assets/6cfa1cf8-8078-4183-b783-8b05a0815e38)
-
+4. Em "Painel de filtros", vários ajustes são necessários para se chegar ao layout dos filtros horizontais: ![Configurações do painel de filtros menu personalizar](https://github.com/user-attachments/assets/6cfa1cf8-8078-4183-b783-8b05a0815e38)
     1. O estilo do painel deve ser "Simples";
     2. A opção "Iniciar com filtros escondidos" deve estar desativada;
     3. A opção "Mostrar o botão 'Esconder fitlros'" deve estar ativada;
@@ -144,6 +141,7 @@ Certifique-se de que:
     9. A opção "Não esconder filtros mesmo em dispositivos móveis" deve estar desativada;
     10. O tamanho horizontal dos filtros dee ser 250px;
     11. A borda dos filtros deve ter tamanho 0;
+
 
 ## 4. Definindo a coleção como a coleção de Eventos Atual
 
