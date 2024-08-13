@@ -151,9 +151,10 @@ No menu "Aparência" -> "Personalizar" -> scrolle até a seção "Item de _Nome 
 Certifique-se de que:
 1. Na área "Elementos do item do Tainacan, a terceira opção (Metadados, documento, anexos) esteja selecionada;
 2. Em "Exibir rótulos de seção":
-    1. A fonte das seções esteja 21px, peso 700;
+    1. A fonte das seções esteja "21px", peso 700;
     2. Os rótulos da seção "Documentos" e "Metadados" estejam todos em branco;
-3. Em "Documentos e anexos", na aba "Geral": ![Configurações da área de documentos e anexos no menu personalizar](https://github.com/user-attachments/assets/acd06ac7-4a1a-416b-abf7-b08e66302a49)
+3. Em "Documentos e anexos", na aba "Geral":
+![Configurações da área de documentos e anexos no menu personalizar](https://github.com/user-attachments/assets/acd06ac7-4a1a-416b-abf7-b08e66302a49)
     1. A segunda caixa de layout "Documentos e anexos em conjunto" esteja marcada;
     2. A opção "Esconder botão de baixar documento" esteja ativida;
     3. A opção "Desativar lightbox (modal de zoom) na visualização principal." esteja desativida; 
