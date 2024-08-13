@@ -141,7 +141,65 @@ Certifique-se de que:
     9. A opção "Não esconder filtros mesmo em dispositivos móveis" deve estar desativada;
     10. O tamanho horizontal dos filtros dee ser 250px;
     11. A borda dos filtros deve ter tamanho 0;
+5. Em "Paginação", desative a opção "Mostrar o botão 'Ir para a página'";
+6. Certifique-se de que a largura do contâiner está determinada como "Padrão".
 
+### Configurações do template da Página do Item (página da atividade do evento)
+
+No menu "Aparência" -> "Personalizar" -> scrolle até a seção "Item de _Nome da edição e do evento_".
+
+Certifique-se de que:
+1. Na área "Elementos do item do Tainacan, a terceira opção (Metadados, documento, anexos) esteja selecionada;
+2. Em "Exibir rótulos de seção":
+    1. A fonte das seções esteja 21px, peso 700;
+    2. Os rótulos da seção "Documentos" e "Metadados" estejam todos em branco;
+3. Em "Documentos e anexos", na aba "Geral": ![Configurações da área de documentos e anexos no menu personalizar](https://github.com/user-attachments/assets/acd06ac7-4a1a-416b-abf7-b08e66302a49)
+    1. A segunda caixa de layout "Documentos e anexos em conjunto" esteja marcada;
+    2. A opção "Esconder botão de baixar documento" esteja ativida;
+    3. A opção "Desativar lightbox (modal de zoom) na visualização principal." esteja desativida; 
+    4. A opção "Esconder o nome de arquivos no carrossel." esteja ativida; 
+    5. A opção "Esconder a legenda dos arquivos." esteja ativida; 
+    6. A opção "Esconder o nome dos arquivos." esteja ativida; 
+    7. A opção "Esconder a descrição dos arquivos." esteja ativida;
+    8. A opção "Esconder a legenda dos arquivos (lightbox)." esteja desativida;
+    9. A opção "Esconder o nome dos arquivos (lightbox)." esteja ativida;
+    10. A opção "Esconder a descrição dos arquivos (lightbox)." esteja ativida;  
+3. Em "Documentos e anexos", na aba "Design", defina a "Altura máxima do slider principal" como "32vh";
+4. Em "Metadados do item", na aba "Geral", certifique-se de que:
+    1. A "Largura das colunas de metadados" esteja "200px";
+    2. O "Título principal na lista de metadados" e a "Miniatura do item na lista de metadados" estejam ambos desativados;
+5. Em "Metadados do item", na aba "Design", certifique-se de que:
+    1. A fonte dos rótulos de metadado seja "16px", peso "600";
+    2. A fonte dos valores dos metadados seja "16px", peso padrão;
+6. Certifique-se que a opção "Exibir 'Itens relacionados a este' esteja desativada;
+7. Em "Título de _Nome da edição e do evento_", na aba "Geral":
+    1. O layout "Tipo 1" esteja selecionado;
+    2. Os elementos "Caminho de navegação" e "Resumo" estejam desativados;
+    3. Somente um metadado "Metadados do post" deve estar habilitado, acima do "Título";
+    4. No elemento "Metadados do post, somente uma opção "Taxonomias" deve estar desabilitada. Os demais devem estar desativados. O estilo dos itens deve ser "Simples" e o divisor "Nenhum";
+    5. Na opção "Taxonomias", deve estar selecionada a taxonomia "Tipo da atividade", com estilo "Padrão";
+    6. O Espaçamento inferior do contêiner deve ser "40px";
+8. Em "Título de _Nome da edição e do evento_", na aba "Design":
+    1. Em "Fonte do título", certifique-se de que a fonte está com peso "500" e tamanhos: "24px" para desktop, "20px" para tablet, "16px" para mobile;
+    2. A cor do título deve ser a cor 3 da paleta;
+    3. Em "Fonte do meta", certifique-se de que a fonte está com peso "600", altura da linha 1.3 e tamanhos: "40px" para desktop, "30px" para tablet, "20px" para mobile; 
+8. Com o tamanho das fontes customizados, retorne a aba "Geral" e desative o elemento "Título". Embora seu tamanho de fonte seja puxado destas configurações ele é carredado em outro local pelo tema;
+9. Retornando à raiz das configurações da seção "Item de _Nome da edição e do evento_", certifique se na área de "Elementos":
+![Configurações a área de elementos da página do item no menu personalizar](https://github.com/user-attachments/assets/9696b3e8-c1be-4f29-93e1-7d32a976ec11)
+    1. "Imagem destacada", "Caixa do autor" e "Posts relacionados" estejam desativados;
+    2. "Caixa de compartilhamento", "Navegação de posts" e "Comentários" estejam ativados;
+10. Em "Caixa de compartilhamento, na aba "Geral":
+    1. Certifique-se de que a localização da caixa seja "Inferior";
+    2. O título do módulo deve ser "Compartilhe com família e amigos";
+    3. A tag do título do módulo deve ser H4;
+    4. As redes ativadas devem ser "Facebook", "X", "Pinterest", "Linkedin", "Telegram", "WhatsApp" e "Email".
+    5. O "Tamanho do ícone" deve ser "21px";
+    6. O "Espaçamento inferior da caixa" deve ser "42px";
+    7. A visibilidade deve estar ativa para todos os dispositivos;
+10. Em "Caixa de compartilhamento, na aba "Design":
+    1. A "Fonte do título do módulo" deve ter peso "700" e tamanho "21px";
+    2. A "Cor da fonte do título do módulo" deve ser a cor 4 da paleta de cores;
+    3. A borda deve ser "nenhum";
 
 ## 4. Definindo a coleção como a coleção de Eventos Atual
 
