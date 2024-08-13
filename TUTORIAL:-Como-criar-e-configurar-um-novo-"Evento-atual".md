@@ -1,6 +1,10 @@
 O conceito de "Evento atual" é bastante importante no VisiteMuseus. Embora a plataforma venha a servir de repositório para todos os eventos organizados pelo Ibram a partir da 18ª Primavera de Museus, busca-se simplificar ao máximo o acesso tanto do público externo quanto dos gestores, privilegiando-se sempre a visão de qual é o Evento que está acontecendo no momento. Este título é revezado semestralmente pelas edições da Primavera dos Museus e da Semana Nacional dos Museus. 
 
-Foi-se criada uma modelagem para que o mínimo possível de ajustes precise ser feito sempre que uma nova edição for criada e colocada como "Evento atual". Porém, existem algumas etapas que precisam ser observadas e que não puderam ser automatizadas na modelagem atual do sistema. Descrevemos aqui um passo a passo para o lançamento de uma edição de "Evento atual"
+Foi-se criada uma modelagem para que o mínimo possível de ajustes precise ser feito sempre que uma nova edição for criada e colocada como "Evento atual". Porém, existem algumas etapas que precisam ser observadas e que não puderam ser automatizadas na modelagem atual do sistema. Descrevemos aqui um passo a passo para o lançamento de uma edição de "Evento atual", que envolvem:
+
+1. [A criação e configuração da coleção da edição do evento no Tainacan](#1-configurações-no-tainacan);
+2. A personalização das páginas e definição do evento atual no Tema(#2-configurações-no-tema);
+3. A criação e linkagem das páginas do WordPress relacionadas à edição do evento(#3-configurações-de-páginas-wordpress);
 
 ## 1. Configurações no Tainacan
 
