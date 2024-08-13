@@ -111,7 +111,7 @@ Ao fazer este processo, recarregue a página de tempo em tempos para confirmar q
 
 ## 2. Configurações no Tema
 
-O tema VisiteMuseus é um tema filho do Tema Blcoksy, que graças ao plugin de Integração com Tainacan possui várias funcionalidades que permitem a personalização dos templates do Tainacan visualmente. Estas adaptações, porém, são feitas por coleção, o que significa que com foi criada uma nova coleção, é preciso repetir nesta coleção os ajustes feitos em coleções de eventos existentes. 
+O tema VisiteMuseus é um tema filho do Tema Blocksy, que graças ao plugin de Integração com Tainacan possui várias funcionalidades que permitem a personalização dos templates do Tainacan visualmente. Estas adaptações, porém, são feitas _por coleção_, o que significa que sendo criada uma nova coleção, é preciso repetir nesta coleção os ajustes feitos em coleções de eventos existentes. 
 
 ### 2.1. Personalizando os templates do tema para as páginas públicas
 
@@ -162,7 +162,7 @@ Certifique-se de que:
 2. Em "Exibir rótulos de seção":
     1. A fonte das seções esteja "21px", peso 700;
     2. Os rótulos da seção "Documentos" e "Metadados" estejam todos em branco;
-3. Em "Documentos e anexos", na aba "Geral":
+3. Em "Documentos e anexos", na aba "Geral":                                                            
 ![Configurações da área de documentos e anexos no menu personalizar](https://github.com/user-attachments/assets/acd06ac7-4a1a-416b-abf7-b08e66302a49)
     1. A segunda caixa de layout "Documentos e anexos em conjunto" esteja marcada;
     2. A opção "Esconder botão de baixar documento" esteja ativida;
