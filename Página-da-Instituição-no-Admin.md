@@ -1,4 +1,4 @@
-A página de Instituição no Admin serve para concentrar informações que um Gestor de Eventos deve ter sobre sua instituição e sobre o evento atual, bem como ali poder gerir ssuas atividades. Idealmente seria a tela principal sempre que um Gestor fizesse login, mas há a necessidade de ser permitr que um usuário possa gerir mais de uma instituição. 
+A página de Instituição no Admin (ou Página Especial do Evento) serve para concentrar informações que um Gestor de Eventos deve ter sobre sua instituição e sobre o evento atual, bem como ali poder gerir ssuas atividades. Idealmente seria a tela principal sempre que um Gestor fizesse login, mas há a necessidade de ser permitr que um usuário possa gerir mais de uma instituição. 
 
 ## Arquivos envolvidos
 - [/inc/instituicao.php](https://github.com/tainacan/cne/blob/main/inc/instituicao.php) - A classe CNE_Instituicao_Page, responsável pela página de uma instituição no lado administrativo;
