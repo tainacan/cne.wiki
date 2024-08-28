@@ -202,7 +202,7 @@ Certifique-se de que:
     1. Certifique-se de que a localização da caixa seja "Inferior";
     2. O título do módulo deve ser "Compartilhe com família e amigos";
     3. A tag do título do módulo deve ser H4;
-    4. As redes ativadas devem ser "Facebook", "X", "Pinterest", "Linkedin", "Telegram", "WhatsApp" e "Email".
+    4. As redes ativadas devem ser "Facebook", "X", "Telegram" e "WhatsApp".
     5. O "Tamanho do ícone" deve ser "21px";
     6. O "Espaçamento inferior da caixa" deve ser "42px";
     7. A visibilidade deve estar ativa para todos os dispositivos;
